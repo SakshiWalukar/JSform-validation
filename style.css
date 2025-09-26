@@ -1,0 +1,119 @@
+
+    * {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      padding: 1rem;
+      background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    }
+
+    h2 {
+      text-align: center;
+      color: #2d3436;
+      margin-bottom: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    form {
+      padding:2rem;
+      background-color: #ffffff;
+      width: 60%;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s ease-in-out;
+    }
+
+    form:hover {
+      transform: scale(1.02);
+    }
+
+    label {
+      font-weight: 600;
+      color: #2d3436;
+    }
+
+    input,
+    textarea,
+    select {
+      width: 100%;
+      padding: 0.8rem;
+      border: 1px solid #dfe6e9;
+      border-radius: 0.6rem;
+      outline: none;
+      font-size: 1rem;
+      transition: 0.3s ease;
+    }
+
+    input:focus,
+    textarea:focus,
+    select:focus {
+      border-color: rgb(9, 132, 227);
+      box-shadow: 0 0 6px rgba(9, 132, 227, 0.4);
+    }
+
+    button {
+      background: rgb(9, 132, 227);
+      color: rgb(255, 255, 255);
+      font-size: 1rem;
+      padding: 0.9rem;
+      border: none;
+      border-radius: 0.6rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: rgb(116, 185, 255);
+    }
+
+    
+    .user-input {
+      margin-top: 2rem;
+      height:10rem ;
+      width: 50%;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      background-color: #5972e2;
+      padding: 1.5rem;
+    }
+
+    .user-input label {
+      font-weight: 600;
+    }
+  .gender-group {
+  display: flex;
+  gap: 2rem; 
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.gender-group label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+}
+
+.gender-group input[type="radio"] {
+  accent-color: #0984e3; 
+  width: 1rem;
+  height: 1rem;
+  cursor: pointer;
+}
+
+
+    @media (max-width: 768px) {
+      form, .user-input {
+        width: 100%;
+      }
+    }
